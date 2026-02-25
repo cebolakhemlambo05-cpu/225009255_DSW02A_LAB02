@@ -1,0 +1,23 @@
+div, span{
+    font-family:cursive;
+    font-size: medium;
+    border: 2px solid black;
+
+}
+.id{
+    background-color: yellow;
+}
+.class span{
+    font-style: italic;
+}
+body{
+    display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto auto auto;
+  width: 80%;
+  margin: 0 auto;
+}
+#H{width: 33.3%;
+    margin:auto;
+    text-align: right;
+}
